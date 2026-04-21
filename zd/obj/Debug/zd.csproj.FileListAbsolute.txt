@@ -1,0 +1,7 @@
+C:\Users\Ольга\Desktop\zd\bin\Debug\zd.exe.config
+C:\Users\Ольга\Desktop\zd\bin\Debug\zd.exe
+C:\Users\Ольга\Desktop\zd\bin\Debug\zd.pdb
+C:\Users\Ольга\Desktop\zd\obj\Debug\zd.csproj.AssemblyReference.cache
+C:\Users\Ольга\Desktop\zd\obj\Debug\zd.csproj.CoreCompileInputs.cache
+C:\Users\Ольга\Desktop\zd\obj\Debug\zd.exe
+C:\Users\Ольга\Desktop\zd\obj\Debug\zd.pdb

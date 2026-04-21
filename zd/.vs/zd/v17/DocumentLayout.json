@@ -1,0 +1,97 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u041A\u0432\u0430\u043B\u0438\u043A\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 \u043D\u0430 C#\\zd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D58F5993-C03F-4015-B699-AA23BA3062C2}|..\\Tests\\Tests.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u043A\u0432\u0430\u043B\u0438\u043A\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 \u043D\u0430 c#\\tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Tests\\UnitTest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1A1FE04-273B-48C0-A517-6792B383AC9B}|zd.csproj|d:\\\u0443\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u043A\u0432\u0430\u043B\u0438\u043A\\\u0437\u0430\u0434\u0430\u043D\u0438\u0435 \u043D\u0430 c#\\zd\\roadcoverwithgrip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1A1FE04-273B-48C0-A517-6792B383AC9B}|zd.csproj|solutionrelative:roadcoverwithgrip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1A1FE04-273B-48C0-A517-6792B383AC9B}|zd.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u041A\u0432\u0430\u043B\u0438\u043A\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 \u043D\u0430 C#\\zd\\roadcover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1A1FE04-273B-48C0-A517-6792B383AC9B}|zd.csproj|solutionrelative:roadcover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1A1FE04-273B-48C0-A517-6792B383AC9B}|zd.csproj|D:\\\u0423\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u041A\u0432\u0430\u043B\u0438\u043A\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 \u043D\u0430 C#\\zd\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1A1FE04-273B-48C0-A517-6792B383AC9B}|zd.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u041A\u0432\u0430\u043B\u0438\u043A\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 \u043D\u0430 C#\\Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\Tests\\UnitTest1.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u041A\u0432\u0430\u043B\u0438\u043A\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 \u043D\u0430 C#\\Tests\\UnitTest1.cs",
+              "RelativeToolTip": "..\\Tests\\UnitTest1.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T13:37:00.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Tests\\UnitTest1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T13:31:56.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RoadCoverWithGrip.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u041A\u0432\u0430\u043B\u0438\u043A\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 \u043D\u0430 C#\\zd\\RoadCoverWithGrip.cs",
+              "RelativeDocumentMoniker": "RoadCoverWithGrip.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u041A\u0432\u0430\u043B\u0438\u043A\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 \u043D\u0430 C#\\zd\\RoadCoverWithGrip.cs",
+              "RelativeToolTip": "RoadCoverWithGrip.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAmwC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T13:25:19.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RoadCover.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u041A\u0432\u0430\u043B\u0438\u043A\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 \u043D\u0430 C#\\zd\\RoadCover.cs",
+              "RelativeDocumentMoniker": "RoadCover.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u041A\u0432\u0430\u043B\u0438\u043A\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 \u043D\u0430 C#\\zd\\RoadCover.cs",
+              "RelativeToolTip": "RoadCover.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAiwFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T13:24:37.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0423\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u041A\u0432\u0430\u043B\u0438\u043A\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 \u043D\u0430 C#\\zd\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\\u0423\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441\\\u041A\u0432\u0430\u043B\u0438\u043A\\\u0417\u0430\u0434\u0430\u043D\u0438\u0435 \u043D\u0430 C#\\zd\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T13:23:33.156Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
